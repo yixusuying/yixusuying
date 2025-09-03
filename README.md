@@ -1,16 +1,37 @@
-## Hi there 👋
+## 你好！👋 我是 yixusuying
 
-<!--
-**yixusuying/yixusuying** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **前端工程师** | **前百度工程师**，1年+开发经验  
+💼 专注于 **B端产品 & 低代码平台开发**  
+🛠️ 擅长 **React/Vue + 复杂表单系统 + 数据可视化**
 
-Here are some ideas to get you started:
+### 🎯 目前在做的事
+- 🔧 构建创新的低代码表单编辑器
+- 📊 开发高级图表配置平台
+- 🚀 探索现代前端架构设计
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💡 职业亮点
+- 🏢 **前百度前端工程师** (2024-2025)
+- 📈 负责B端产品开发，服务 **700+** 企业用户
+- 🛠️ 设计并实现复杂表单系统和拖拽交互界面
+- ⚡ 通过性能优化提升应用加载速度 **首屏（4.2s - 2.3s）**
+- 👥 参与 **30** 人规模团队协作，具备完整项目交付经验
+
+### 🔧 技术栈
+`React` `Vue` `TypeScript` `Webpack` `Vite` `低代码开发` `数据可视化`
+
+### 📚 专业方向
+- 🎨 **低代码平台架构** - 表单配置引擎、可视化拖拽系统
+- 📊 **数据可视化** - 图表组件库、配置化图表生成
+- ⚡ **前端工程化** - 构建优化、性能调优、代码规范
+
+### 🌟 开源项目
+正在构建中... 敬请期待！
+
+### 📫 联系方式
+- 💼 寻求 **前端工程师** 新机会（中/高级职位）
+- 🌐 作品集：[即将上线]
+- 📧 邮箱：735490965@qq.com
+- 💬 微信：z15277242722
+
+---
+> 💭 **关于我：** 在百度的一年里深度参与B端产品核心功能开发，积累了大厂工程化经验和代码规范意识。现寻求新平台继续发挥技术价值，特别关注有挑战性的前端架构和用户体验优化工作。
